@@ -1,0 +1,10 @@
+D:\Nguyễn Tấn Tài 11cnpm2 1150080115\Nguyễn Tấn Tài-11CNpm2-1150080115\Nguyễn Tấn Tài-11CNpm2-1150080115\bin\Debug\Nguyễn Tấn Tài-11CNpm2-1150080115.exe
+D:\Nguyễn Tấn Tài 11cnpm2 1150080115\Nguyễn Tấn Tài-11CNpm2-1150080115\Nguyễn Tấn Tài-11CNpm2-1150080115\bin\Debug\Nguyễn Tấn Tài-11CNpm2-1150080115.exe.config
+D:\Nguyễn Tấn Tài 11cnpm2 1150080115\Nguyễn Tấn Tài-11CNpm2-1150080115\Nguyễn Tấn Tài-11CNpm2-1150080115\obj\Debug\Nguyễn Tấn Tài-11CNpm2-1150080115.csproj.AssemblyReference.cache
+D:\Nguyễn Tấn Tài 11cnpm2 1150080115\Nguyễn Tấn Tài-11CNpm2-1150080115\Nguyễn Tấn Tài-11CNpm2-1150080115\obj\Debug\Nguyễn_Tấn_Tài_11CNpm2_1150080115.Properties.Resources.resources
+D:\Nguyễn Tấn Tài 11cnpm2 1150080115\Nguyễn Tấn Tài-11CNpm2-1150080115\Nguyễn Tấn Tài-11CNpm2-1150080115\obj\Debug\Nguyễn Tấn Tài-11CNpm2-1150080115.csproj.GenerateResource.cache
+D:\Nguyễn Tấn Tài 11cnpm2 1150080115\Nguyễn Tấn Tài-11CNpm2-1150080115\Nguyễn Tấn Tài-11CNpm2-1150080115\obj\Debug\Nguyễn Tấn Tài-11CNpm2-1150080115.csproj.CoreCompileInputs.cache
+D:\Nguyễn Tấn Tài 11cnpm2 1150080115\Nguyễn Tấn Tài-11CNpm2-1150080115\Nguyễn Tấn Tài-11CNpm2-1150080115\obj\Debug\Nguyễn Tấn Tài-11CNpm2-1150080115.exe
+D:\Nguyễn Tấn Tài 11cnpm2 1150080115\Nguyễn Tấn Tài-11CNpm2-1150080115\Nguyễn Tấn Tài-11CNpm2-1150080115\obj\Debug\Nguyễn Tấn Tài-11CNpm2-1150080115.pdb
+D:\Nguyễn Tấn Tài 11cnpm2 1150080115\Nguyễn Tấn Tài-11CNpm2-1150080115\Nguyễn Tấn Tài-11CNpm2-1150080115\obj\Debug\Nguyễn Tấn Tài-11CNpm2-1150080115.exe.config
+D:\Nguyễn Tấn Tài 11cnpm2 1150080115\Nguyễn Tấn Tài-11CNpm2-1150080115\Nguyễn Tấn Tài-11CNpm2-1150080115\bin\Debug\Nguyễn Tấn Tài-11CNpm2-1150080115.pdb
